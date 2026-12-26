@@ -7,7 +7,7 @@ Microsoft. The model's name is used only to say what this project is based on.
 |---|---|---|---|
 | `waw-llm-phi:4-mini` | [Phi-4-mini-instruct](https://huggingface.co/microsoft/Phi-4-mini-instruct) | Copyright (c) Microsoft Corporation | [MIT](licenses/Phi-4-mini-LICENSE.txt), [notices](licenses/Phi-4-mini-NOTICE.md) |
 
-## Changes made by waw
+## Changes made by Web Art Work
 
 - New model name, system prompt and context size.
 - The weights are not modified. Setup downloads the quantized build published in the Ollama library.
